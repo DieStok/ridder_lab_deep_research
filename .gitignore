@@ -1,0 +1,28 @@
+# Inherit conventions from monorepo root .gitignore; this file only adds
+# tool-specific patterns. Keep narrow.
+
+.venv/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+logs/
+*.log
+data/
+
+# LangGraph + vector store artefacts
+.langgraph_checkpoints/
+.chroma/
+*.sqlite
+*.duckdb
+
+# Models / heavy binaries that should never enter git
+models/
+*.gguf
+
+# Test / dev artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
